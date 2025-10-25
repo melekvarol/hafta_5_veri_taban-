@@ -1,0 +1,53 @@
+create database bakkal;
+go 
+use bakkal;
+go
+
+create table urunler(
+urun_id int primary key,
+urun_adi varchar(20),
+barkod_no varchar(30),
+stok_miktari int);
+
+create table musteriler(
+musteri_id int primary key,
+ad_soyad varchar(10),
+telefon varchar(10),
+adres text);
+
+create table satislar(
+satis_id int primary key,
+satis_adi varchar(10),
+satis_fiyati smallmoney,
+satis_miktari int);
+
+create table alislar(
+alis_id int primary key,
+alis_adi varchar(10),
+alis_fiyati smallmoney,
+alis_miktari int);
+//////////////////////////////////////////
+insert into () values()
+insert into musteriler(musteri_id, ad_soyad, telefon, adres)
+values (2,'esma_yılz', '636337', 'yeuıeueı')
+insert into musteriler(musteri_id, ad_soyad, telefon, adres)
+values (3,'ema_yılz', '63637', 'yuıeueı')
+
+insert into urunler(urun_id, urun_adi, barkod_no, stok_miktari)
+values(2, 'peynr_piza', '35364', '65')
+insert into urunler(urun_id, urun_adi, barkod_no, stok_miktari)
+values(3, 'ciko_süt', '45364', '85')
+
+insert into satislar(satis_id, satis_adi, satis_fiyati, satis_miktari)
+values(4, 'unlu_mamül', '50', '46')
+insert into satislar(satis_id, satis_adi, satis_fiyati, satis_miktari)
+values(5, 'süt_urun', '40', '36')
+
+insert into alislar(alis_id, alis_adi, alis_fiyati, alis_miktari)
+values(7, 'nakit_para', '80', '28')
+insert into alislar(alis_id, alis_adi, alis_fiyati, alis_miktari)
+values(8, 'iban_no', '90', '82')
+//////////////////////////////////////////////
+UPDATE musteriler
+SET ad_soyad='ali_ylm'
+WHERE musteri_id=2;
